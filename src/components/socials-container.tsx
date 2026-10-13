@@ -24,7 +24,7 @@ export function SocialsContainer() {
   // ...
   return (
     <ul
-      className="flex items-center justify-start gap-2 pt-6 md:pt-0"
+      className="flex items-center justify-start gap-2 pt-6 lg:pt-0"
       aria-label="Social media"
     >
       {SOCIAL_LINKS.map(({ name, url, icon: Icon }) => (
