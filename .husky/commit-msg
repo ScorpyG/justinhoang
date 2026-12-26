@@ -1,1 +1,2 @@
-commitlint --edit "$1"
+#!/bin/bash
+bunx commitlint --edit "$1"

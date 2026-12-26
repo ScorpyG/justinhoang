@@ -34,26 +34,8 @@ export function AboutMeSection() {
         </p>
 
         <p className="text-muted-foreground leading-relaxed">
-          Currently, I&apos;m going to{' '}
-          <Link
-            href="https://www.bcit.ca/"
-            target="_blank"
-            rel="noreferrer noopener"
-            aria-label="BCIT website (opens in a new tab)"
-            className={cn(
-              'font-semibold underline-offset-4 hover:underline',
-              'hover:text-foreground transition-colors duration-200'
-            )}
-          >
-            BCIT
-          </Link>{' '}
-          to get my Electrical License and working toward a Red Seal
-          qualification to work as an electrician. Cuz y not?
-        </p>
-
-        <p className="text-muted-foreground leading-relaxed">
-          In my spare time, you can find me on the treadmill, or building some
-          robots with my 3D printer.
+          In my spare time, you can find me on the treadmill, video games, or 3D
+          printing and building robots.
         </p>
       </div>
     </section>

@@ -54,7 +54,7 @@ export default function FadeIn({
       ref={elementRef}
       className={cn(
         // Scroll anchoring follows this translate and shifts the page on refresh.
-        '[overflow-anchor:none] transition-all duration-700 ease-out',
+        'transition-all duration-700 ease-out [overflow-anchor:none]',
         isMounted ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0',
         className
       )}
