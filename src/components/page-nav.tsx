@@ -18,10 +18,6 @@ const LINKS = [
     label: 'Projects',
     href: '#projects',
   },
-  {
-    label: 'Resume',
-    href: '/resume.pdf',
-  },
 ] as const;
 
 // ---------------------------------------------------------------

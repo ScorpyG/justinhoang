@@ -48,7 +48,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     <html
       lang="en"
       className={cn(
-        'h-full overscroll-none scroll-smooth no-scrollbar',
+        'no-scrollbar h-full overscroll-none scroll-smooth',
         'antialiased',
         geistSans.variable,
         geistMono.variable,
